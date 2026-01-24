@@ -7,7 +7,7 @@ from sklearn import svm
 from sklearn.metrics import accuracy_score
 
 #data collection and analysis
-diabetes_data = pd.read_csv('C:\\Users\\agent\OneDrive\Desktop\\ai projects practice\\project_2\\diabetes.csv')
+diabetes_data = pd.read_csv('C:\\Users\\agent\\OneDrive\\Desktop\\ai projects practice\\project_2\\diabetes.csv')
 
 #getting the statistical measures of the data
 print (diabetes_data.describe())
@@ -49,7 +49,7 @@ test_data_accuracy= accuracy_score(X_test_prediction, Y_test)
 print ('Accuracy on the test data :', test_data_accuracy)
 
 #making the system 
-input_data= (4,110,92,0,0,37.6,0.191,30)
+input_data= (7,196,90,0,0,39.8,0.451,41)
 
 #changing the input data to numpy array
 input_data_as_numpy_array=np.asarray(input_data)
